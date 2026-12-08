@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+    <title>Hewen &amp; Nabila | Professional IT Portfolio</title>
+</head>
+
+<body>
+    <header id="webHeader">
+    <p class="team-name">Hewen &amp; Nabila</p>
+    <nav id="navbar">  <!-- Nav bar + Dark Mode Toggle -->
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projectsSection">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education-and-experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="https://github.com/T0Xx5" target="_blank">GitHub</a></li>
+            <button id="darkModeToggle">Dark Mode</button>
+        </ul>
+    </nav>
+    </header>
+
+    <main>  <!-- Main content of the portfolio -->
+        <section id="home">
+            <h3>Professional IT Portfolio</h3>
+            <h1>Hewen &amp; Nabila</h1>
+            <h3>Information Technology | UMass Boston</h3>
+            <!-- Change dimensions as needed -->
+            <img src="images/profile1.jpeg" alt="Profile Picture1" height="120" width="125">
+            <img src="images/profile2.jpeg" alt="Profile Picture2" height="120" width="125">
+            <p>We are Information Technology students at UMass Boston, interesteed in web development, data analytics,
+                and innovative technology solutions.</p> 
+            <a href="#projectsSection"><button id="projectsButton">View Our Projects</button></a>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <h3>Hewen</h3>
+            <p>I'm a first generation college student, 2nd year at UMB, pursuing a degree in Information Technology, and interested in the tech industry.</p> <!-- Remember to change!!-->
+            <h3>Nabila</h3>
+            <p>I am interested in software development and the integration of technology into financial systems.</p> <!-- Remember to change!!-->
+        </section>
+
+        <section id="projectsSection">
+            <h2>Our Projects</h2>
+            <p>A showcase of our work and accomplishments.</p>
+            <div id="filters">
+                <button data-category="all" class="active">All</button>
+                <button data-category="Web">Web</button>
+                <button data-category="Business">Business</button>
+                <button data-category="Data">Data</button>
+            </div>
+                <div id="projectCards"></div>
+        </section>
+
+        <section id="skills">
+            <!-- Replace with your own content -->
+            <h2>Skills</h2>
+            <p>An overview of our technical and soft skills.</p>
+            <ul>
+                <li>Teamwork and Communication</li>
+                <li>Certified in AC and DC electricity</li>
+                <li>Hot works certified</li>
+                <li>OSHA 10 certified</li>
+                <li>HTML Fundamentals</li>
+                <li>CSS Fundamentals</li>
+                <li>Javascript Fundamentals</li>
+                <li>Python Fundamentals</li>
+            </ul>
+        </section>
+
+        <section id="education-and-experience">
+            <!-- Replace with your own content -->
+            <h2>Education and Experience</h2>
+            <p>A summary of our educational backgrounds and professional experience.</p>
+            <table>
+                <thead>
+                    <tr>    <!-- Header row of table -->
+                        <th> Name </th>
+                        <th> Where </th>
+                        <th> Role/Degree </th>
+                        <th> Dates </th>
+                        <th> Description </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>    <!-- Content line 1 of table -->
+                        <td>Hewen</td>
+                        <td>Umass Boston</td>
+                        <td>Information Technology</td>
+                        <td>Ongoing</td>
+                        <td>Currently still pursuing my degree</td>
+                    </tr>
+                    <tr>    <!-- Content line 2 of table -->
+                        <td> </td>
+                        <td>Pawtucket RI</td>
+                        <td>Host</td>
+                        <td>August 2021-Present</td>
+                        <td>Restaurant hosting and customer service</td>
+                    </tr>
+                <thead>
+                    <tr>    <!-- Header row 2 of table -->
+                        <th> Name </th>
+                        <th> Where </th>
+                        <th> Role/Degree </th>
+                        <th> Dates </th>
+                        <th> Description </th>
+                    </tr>
+                </thead>
+                    <tr>    <!-- Content line 3 of table -->
+                        <td>Nabila</td>
+                        <td>Umass Boston</td>
+                        <td>Information Technology</td>
+                        <td>Ongoing</td>
+                        <td>Currently still pursuing my degree</td>
+                    </tr>
+                    <tr>    <!-- Content line 4 of table -->
+                        <td> </td>
+                        <td>Investment Bank</td>
+                        <td>Financial analyst</td>
+                        <td>Laid off</td>
+                        <td>Looking for better opportunities</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <form id="contactForm">
+                <h2>Contact Us</h2>
+                <h3>Our emails</h3>
+                <p>hewenchen07434@icloud.com</p>
+                <p>nabilafifchaouch@gmail.com</p>
+                <p>Please fill out this form to contact us.</p>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <p class="error-message" id="nameError"></p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <p class="error-message" id="emailError"></p>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" maxlength="200"></textarea>
+                <p id="charCounter"> <span id="count">0</span>/200</p>
+                <p class="error-message" id="messageError"></p>
+                <button type="submit">Submit</button>
+            </form>
+            <p id="thankYouMessage"></p>
+        </section>
+    </main>
+
+    <footer id="webFooter">
+        <p>Hewen &amp; Nabila | ITC 240 Portfolio | <span id="year"> </span> 
+        <a id="footerLink"href="https://github.com/T0Xx5" target ="_blank">Github</a>. </p>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
