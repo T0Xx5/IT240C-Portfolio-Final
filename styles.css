@@ -1,0 +1,199 @@
+/* Universal border-box */
+*{
+    box-sizing: border-box;
+}
+
+/* Top bar */
+#webHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px 30px;
+    background-color: #14283f;
+    color: #ffffff;
+    margin-bottom: 10px; /* Added to separate header bar from title section */
+}
+
+.team-name {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* NavBar Styles */
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Below header styling */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px 20px;
+    border-style: solid;
+}
+
+#home {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+img {
+    border-radius: 10px;
+    max-width: 300px;
+    max-height: 240px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    max-width: auto;
+    margin: 0 auto;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f8;
+    color: #14283f;
+}
+
+/* Dark mode styling */
+body.dark-mode {
+    background-color: #121212;
+    color: #f9f9f9;
+
+}
+
+body.dark-mode button {
+    background-color: darkslategray;
+    color:#ffffff
+
+}
+
+body.dark-mode #contact {
+    background-color: #23232396;
+    color: #f9f9f9;
+    
+}
+
+/* Project cards + filter buttons*/
+.clicked {
+    background-color: green;
+    color: whitesmoke;
+}
+
+.unclicked {
+    background-color: white;
+    color: black;
+}
+
+.card {
+flex-wrap: wrap;
+gap: auto;
+border: 2px solid #ccc;
+border-radius: 8px;
+padding: 12px;
+margin: 10px 0;
+min-height: auto;
+}
+.card h3 {
+margin: 0 0 6px;
+}
+.card p {
+margin: 0 0 8px;
+}
+
+
+/* Error message colors */
+.error-message {
+    color: red;
+    min-height: 1.2em;
+    margin: 4px 0 0;
+}
+
+#thankYouMessage {
+    color: green;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #717987;
+}
+
+/* Added to footer to separate it from the main content */
+#webFooter {
+    background-color: #14283f;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 15px;
+    margin-top: 10px;
+}
+
+#footerLink {
+    color: white;
+}
+
+#contact {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: 1px solid #14283f;
+    background-color: #ffffff;
+    color: #14283f;
+}
+
+/* Responsive Styles, mobile interface */
+@media (max-width: 600px) {
+    #webHeader {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    #webFooter {
+        
+        align-items: center;
+        gap: 8px;
+    }
+}
