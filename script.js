@@ -3,13 +3,13 @@
 // Credit for project 2 = https://www.voya.com/individuals/learn/budget-calculator
 const projects = [
 {title: "Harbor Books Website", description: "A responsive bookstore website developed to allow digital access to books and information about the book store. (NOT MY WEBSITE, I DON'T TAKE CREDIT FOR THIS WEBPAGE)", category: "Web",
-image: 'images/image1.jpeg', alt: "Harbor Books Website image", skills: ['Html', 'CSS', 'JS']},
+image: 'image1.jpeg', alt: "Harbor Books Website image", skills: ['Html', 'CSS', 'JS']},
 {title: "Personal Budget Calculator", description: "An interactive application that allows users to enter their income and expenses, calculate their total spending, and determine their reminding budget. (Screenshot from voya.com, not my website, I DON'T TAKE CREDIT FOR THIS WEBPAGE)", category: "Business",
-image: 'images/image2.jpeg', alt: "Personal Budget Calculator image", skills: ['JavaScript', 'HTML', 'Form Validation']},
+image: 'image2.jpeg', alt: "Personal Budget Calculator image", skills: ['JavaScript', 'HTML', 'Form Validation']},
 {title: "Interactive Campus Events Board", description: "An interactive website that allows users to explore campus events by category, and display additional information. (From assignment 9)", category: "Web",
-image: 'images/image3.jpeg', alt: 'Interactive Campus Events Board From Assignemnt 9', skills: ['CSS', 'JavaScript', 'DOM Manipulation']},
+image: 'image3.jpeg', alt: 'Interactive Campus Events Board From Assignemnt 9', skills: ['CSS', 'JavaScript', 'DOM Manipulation']},
 {title: "Student Database Management System", description: "A database project designed to organize student records, retrieve information using SQL queries, and manage academic data efficiently. (Fictional project)", category: "Data",
-image: 'images/image4.jpeg', alt: 'Example of Student Database Management System', skills: ['SQL','Database Design', 'Data Retrieval']}
+image: 'image4.jpeg', alt: 'Example of Student Database Management System', skills: ['SQL','Database Design', 'Data Retrieval']}
 ];
 
 // Dark mode toggle
